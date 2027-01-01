@@ -42,7 +42,7 @@ For a stack, multiply everything by the number of cases. One pack of filters is 
 
 ## Build it
 
-1. **[Print the two parts](docs/printing.md)** in PETG.
+1. **[Print the two parts](docs/printing.md)** in PETG. There is a [ready-made Bambu Studio project](models/tengwar-dgx-case.3mf) with our settings.
 2. **[Assembly manual](docs/assembly.md)**: fit the threaded inserts, the filters and the fans.
 3. **[Installation manual](docs/installation.md)**: put the Spark in, wire the fans and stack the cases.
 

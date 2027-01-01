@@ -7,6 +7,7 @@ Vilya is a 3D-printable, fan-cooled, stackable case for the NVIDIA DGX Spark. [R
 | Need | Path |
 |---|---|
 | Printable parts | `models/*.stl` |
+| Bambu Studio project with both parts placed and the published settings | `models/tengwar-dgx-case.3mf` |
 | Print orientation and slicer settings | [docs/printing.md](docs/printing.md) |
 | Build the empty case | [docs/assembly.md](docs/assembly.md) |
 | Fit the Spark, wire the fans, stack | [docs/installation.md](docs/installation.md) |
@@ -37,6 +38,7 @@ On Linux and macOS the interpreter is `.venv/bin/python`. `hero` and `parts_list
 
 - `media/` holds only output of `render/`. Never add photographs.
 - Never add the DGX Spark model by SchwickSchwimmer (MakerWorld 2107931): it is CC BY-NC-SA and this repository is MIT. `parts.spark` is our own model.
+- Bambu Studio writes the MakerWorld account number into `3D/3dmodel.model`. Empty `DesignerUserId` before committing a 3MF.
 - Keep NVIDIA and Noctua logos out of the rendered models.
-- After changing an STL, render again and compare the sizes in `README.md` and `docs/printing.md` with the new bounds.
+- After changing an STL, replace the same part in `models/tengwar-dgx-case.3mf`, render again and compare the sizes in `README.md` and `docs/printing.md` with the new bounds.
 - After changing a build step, update the manual and its scene together.
