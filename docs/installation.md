@@ -6,7 +6,7 @@ This puts the Spark in the finished case, connects the fans and stacks several c
 
 ## 1. Put the heatsink on the Spark
 
-![The thermal pad and the heatsink going on top of the Spark](../media/heatsink.gif)
+![The thermal pad and the heatsink going on top of the Spark](images/heatsink.gif)
 
 1. Wipe the top of the Spark (10) clean and dry.
 2. Remove the film from one side of the thermal pad (8). Lay it on the Spark, centred from left to right. It runs the full depth, and 15 mm of metal stays visible on each side.
@@ -17,7 +17,7 @@ Use a pad between 1 and 2 mm thick. The case leaves 3.5 mm for the pad and some 
 
 ## 2. Slide the Spark in
 
-![The Spark sliding into the back of the chassis](../media/spark.gif)
+![The Spark sliding into the back of the chassis](images/spark.gif)
 
 Slide the Spark in **from the back of the case**. The end with the two handles goes in first, and the end with the ports stays at the back. It rests on the two rails on the floor and should move without force.
 
@@ -25,7 +25,7 @@ Stop when the ports are just inside the rear edge. Nothing holds it there, and i
 
 ## 3. Close the front
 
-![The front panel closing and four screws going in](../media/close.gif)
+![The front panel closing and four screws going in](images/close.gif)
 
 1. If the fan cables are too short to reach past the back of the case, add the 30 cm extension from each fan box now.
 2. Hold the front panel in front of the case, with the cables at the top. Feed one fan cable along each side of the heatsink, until both come out at the back.
@@ -34,7 +34,7 @@ Stop when the ports are just inside the rear edge. Nothing holds it there, and i
 
 ## 4. Connect the fans
 
-![Fan cables, controller and USB cable connected in order](../media/wiring.gif)
+![Fan cables, controller and USB cable connected in order](images/wiring.gif)
 
 The fans take their power from one of the Spark's USB-C ports. The cables come in the boxes of the fans and the controller. Connect them in this order:
 
@@ -59,7 +59,7 @@ At the lowest setting the fans stop completely. To prevent that, press the small
 
 ## 5. Check the airflow
 
-![Air entering through the front fans and leaving at the back](../media/airflow.gif)
+![Air entering through the front fans and leaving at the back](images/airflow.gif)
 
 Hold a strip of paper in front of the panel with the fans at full speed. The fans should pull it **towards** the case. If they push it away, the fans are the wrong way round. Shut the Spark down, unplug the fans, take out the four screws and pull the fans off their rubber mounts. Then put them back as shown in [step 2 of the assembly manual](assembly.md#2-mount-the-filters-and-the-fans).
 
@@ -67,7 +67,7 @@ NVIDIA asks for the front and rear vents of the Spark to stay clear, and for a r
 
 ## 6. Stack the cases
 
-![Three cases stacking on top of each other](../media/stacking.gif)
+![Three cases stacking on top of each other](images/stacking.gif)
 
 Shut a Spark down and let it cool before you lift or move its case.
 

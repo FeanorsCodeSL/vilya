@@ -4,7 +4,7 @@ This builds the empty case: threaded inserts in the chassis, then filters and fa
 
 ## 1. Fit the threaded inserts
 
-![A soldering iron pressing four brass inserts into the chassis](../media/inserts.gif)
+![A soldering iron pressing four brass inserts into the chassis](images/inserts.gif)
 
 The inserts (6) give the screws a metal thread to hold, so you can open the case many times without wearing out the plastic.
 
@@ -22,7 +22,7 @@ The holes in the middle, one above and one below, are spare. Four screws hold th
 
 ## 2. Mount the filters and the fans
 
-![Rubber mounts, filters and fans going onto the front panel](../media/fans.gif)
+![Rubber mounts, filters and fans going onto the front panel](images/fans.gif)
 
 1. **Take the brown rubber corner pads off both fans (3).** They make the fan slightly larger, and it has to fit in an 81 mm opening.
 2. Push the eight rubber mounts (5) through the front panel (2) **from the outside**, so the round heads stay on the outside. They go in the eight holes around the two honeycombs, four for each. The six holes with a raised ring are for the screws: leave them empty.

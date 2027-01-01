@@ -73,7 +73,7 @@ def see_through(name, color, opacity):
 
 
 def tinted_by_object(name):
-    material = principled(name, (0, 0, 0), 0.5, Emission_Strength=0.9)
+    material = principled(name, (0, 0, 0), 0.5, Emission_Strength=0.55)
     tree = material.node_tree
     info = tree.nodes.new("ShaderNodeObjectInfo")
     shader = tree.nodes["Principled BSDF"]
@@ -100,13 +100,13 @@ def build_materials():
         "pad": principled("thermal pad", (0.22, 0.42, 0.62), 0.75),
         "brass": principled("brass", (0.83, 0.57, 0.20), 0.25, 1.0),
         "steel": principled("steel", (0.55, 0.56, 0.58), 0.25, 1.0),
-        "screw": principled("black screw", (0.03, 0.03, 0.033), 0.3, 0.8),
-        "cable": principled("cable", (0.018, 0.018, 0.020), 0.55),
-        "plug": principled("plug", (0.030, 0.030, 0.033), 0.4),
+        "screw": principled("steel screw", (0.42, 0.43, 0.45), 0.3, 1.0),
+        "cable": principled("cable", (0.085, 0.088, 0.095), 0.5),
+        "plug": principled("plug", (0.045, 0.047, 0.052), 0.4),
         "white": principled("dial mark", (0.82, 0.82, 0.84), 0.45),
         "green led": principled("green led", (0.03, 0.55, 0.12), 0.3, Emission_Color=(0.05, 0.9, 0.2, 1), Emission_Strength=1.5),
         "amber led": principled("amber led", (0.85, 0.35, 0.02), 0.3, Emission_Color=(1.0, 0.42, 0.03, 1), Emission_Strength=1.5),
-        "handle": principled("tool handle", (0.05, 0.16, 0.42), 0.45),
+        "handle": principled("tool handle", (0.62, 0.30, 0.02), 0.4),
         "hot tip": principled("hot tip", (0.62, 0.42, 0.30), 0.3, 1.0, Emission_Color=(1.0, 0.25, 0.05, 1), Emission_Strength=0.35),
         "air": tinted_by_object("air"),
     }

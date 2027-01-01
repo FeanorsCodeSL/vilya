@@ -70,7 +70,7 @@ def setup_light(center, radius):
         data = bpy.data.lights.new("lamp", "AREA")
         data.shape = "DISK"
         data.size = radius * 1.9 * size
-        data.energy = strength * radius * radius * 4.6
+        data.energy = strength * radius * radius * 6.6
         lamp = bpy.data.objects.new("lamp", data)
         lamp.location = Vector(center) + offset
         lamp.rotation_euler = (-offset).to_track_quat("-Z", "Y").to_euler()

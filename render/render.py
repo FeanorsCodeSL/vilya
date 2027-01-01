@@ -10,10 +10,10 @@ from mathutils import Vector
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import stage
-from encode import annotate, compose, write_gif, write_mp4
+from encode import annotate, compose, write_gif
 from scenes import SCENES
 
-MEDIA = Path(__file__).resolve().parent.parent / "media"
+IMAGES = Path(__file__).resolve().parent.parent / "docs" / "images"
 
 
 def render_frame(path):
@@ -53,13 +53,12 @@ def render_scene(name, output, size, samples, only):
             frames.append(Path(folder) / f"{index:04d}.png")
             compose(path).save(frames[-1])
         write_gif(frames, scene.hold, output / f"{name}.gif", scene.accents)
-        write_mp4(frames, scene.hold, output / f"{name}.mp4")
 
 
 def main():
     parser = argparse.ArgumentParser(description="Render the Vilya images and animations.")
     parser.add_argument("scenes", nargs="*", default=list(SCENES), help=f"any of: {', '.join(SCENES)}")
-    parser.add_argument("--output", type=Path, default=MEDIA)
+    parser.add_argument("--output", type=Path, default=IMAGES)
     parser.add_argument("--size", type=int, nargs=2, default=(1200, 800), metavar=("WIDTH", "HEIGHT"))
     parser.add_argument("--samples", type=int, default=96)
     parser.add_argument("--at", type=float, nargs="+", help="render stills at these moments (0 to 1) instead of an animation")

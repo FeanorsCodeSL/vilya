@@ -86,16 +86,6 @@ def frame_view(center, radius, direction, distance, target=None, floor=0.0, lens
     return stage.setup_camera(target or center, direction, distance, lens)
 
 
-def hero():
-    build = Build()
-    case = build.finished_case()
-    for level in (1, 2):
-        case.duplicate((0, 0, level * parts.STACK_PITCH))
-    case.duplicate((-235, -70, 0))
-    frame_view((-10, 70, 130), 230, (-0.55, -1, 0.36), 1420, (-26, 60, 132))
-    return Scene(1, lambda t: stage.spin(build.wheels, 0.3))
-
-
 def exploded():
     build = Build()
     build.chassis()
@@ -311,7 +301,7 @@ def airflow():
             warm = smooth(y, 40, 200)
             edge = min(smooth(progress, 0.0, 0.10), 1 - smooth(progress, 0.90, 1.0))
             arrow.location = (x, y, z)
-            arrow.color = (0.02 + 0.98 * warm, 0.30 - 0.10 * warm, 0.95 * (1 - warm) + 0.01, edge)
+            arrow.color = (0.04 + 0.92 * warm, 0.32 + 0.09 * warm, 0.95 - 0.94 * warm, edge)
 
     return Scene(36, pose, hold=0)
 
@@ -332,4 +322,4 @@ def stacking():
     return Scene(80, pose)
 
 
-SCENES = {scene.__name__: scene for scene in (hero, parts_list, exploded, inserts, fans, heatsink, spark, close, wiring, airflow, stacking)}
+SCENES = {scene.__name__: scene for scene in (parts_list, exploded, inserts, fans, heatsink, spark, close, wiring, airflow, stacking)}

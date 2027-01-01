@@ -1,18 +1,19 @@
 # Vilya
 
-<img src="media/hero.png" alt="A single Vilya case next to a stack of three" width="100%">
+<a href="https://feanorscode.com/en"><img src="docs/images/card.png" alt="Vilya. A cool, stackable case for the DGX Spark." width="100%"></a>
 
-**A case you can print for the NVIDIA DGX Spark. It pushes filtered air over the machine, and it stacks.**
+**Print a case that keeps your DGX Spark in filtered, moving air, and stack as many as you own.**
 
+[![Print in PETG](https://img.shields.io/badge/print-PETG-f2c04b)](docs/printing.md)
 [![MIT license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 The DGX Spark slides into a printed shell with a large heatsink on top of it. Two quiet 80 mm fans at the front pull air through dust filters, send it at the Spark and between the heatsink fins, and let it out through the open rear. A dial sets how fast the fans turn. If you own more than one Spark, each case locks onto the one below.
 
-![Every part of the case coming together](media/exploded.gif)
+![Every part of the case coming together](docs/images/exploded.gif)
 
 ## What you need
 
-<img src="media/parts_list.png" alt="The parts of the case, numbered" width="100%">
+<img src="docs/images/parts_list.png" alt="The parts of the case, numbered" width="100%">
 
 For one case:
 
@@ -44,11 +45,17 @@ For a stack, multiply everything by the number of cases. One pack of filters is 
 2. **[Assembly manual](docs/assembly.md)**: fit the threaded inserts, the filters and the fans.
 3. **[Installation manual](docs/installation.md)**: put the Spark in, wire the fans and stack the cases.
 
-Each stage has its own animation. The same animations are in [media](media) as MP4 videos, in higher resolution.
+Each stage has its own animation.
 
 ## Size
 
 One case is 172 mm wide, 201 mm deep and 107 mm high. Each case you stack adds 104 mm, so three of them stand 315 mm high.
+
+## Documentation and support
+
+- [Printing guide](docs/printing.md) · [Assembly manual](docs/assembly.md) · [Installation manual](docs/installation.md)
+- [Report a problem or suggest an improvement](https://github.com/FeanorsCodeSL/vilya/issues/new)
+- To see what your Sparks are doing once they are in their cases, try [Cendelë](https://github.com/FeanorsCodeSL/Cendele), our DGX Spark dashboard
 
 ## License
 

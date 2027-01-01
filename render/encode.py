@@ -5,18 +5,28 @@ from pathlib import Path
 import numpy
 from PIL import Image, ImageDraw, ImageFont
 
-BACKDROP = (196, 203, 213)
+BACKDROP_EDGE = (13, 33, 64)
+BACKDROP_GLOW = (40, 78, 130)
 FRAMES_PER_SECOND = 20
 GIF_WIDTH = 800
 GIF_COLORS = 200
 STILL_PIXEL_TOLERANCE = 3
-INK = (24, 30, 40)
-PAPER = (255, 255, 255)
+GOLD = (242, 192, 75)
+NAVY = (10, 22, 40)
+
+
+def backdrop(width, height):
+    rows, columns = numpy.mgrid[0:height, 0:width]
+    distance = numpy.hypot(columns / width - 0.5, 0.9 * (rows / height - 0.5)) / 0.62
+    fade = numpy.clip(distance, 0, 1)[..., None]
+    fade = fade * fade * (3 - 2 * fade)
+    pixels = numpy.array(BACKDROP_GLOW) * (1 - fade) + numpy.array(BACKDROP_EDGE) * fade
+    return Image.fromarray(pixels.round().astype(numpy.uint8)).convert("RGBA")
 
 
 def compose(path):
     rendered = Image.open(path).convert("RGBA")
-    canvas = Image.new("RGBA", rendered.size, (*BACKDROP, 255))
+    canvas = backdrop(*rendered.size)
     canvas.alpha_composite(rendered)
     return canvas.convert("RGB")
 
@@ -28,10 +38,10 @@ def annotate(image, marks):
     for number, (x, y), (dx, dy) in marks:
         cx, cy = x + dx * unit, y + dy * unit
         radius = 21 * unit
-        draw.line((x, y, cx, cy), fill=INK, width=max(round(2.5 * unit), 1))
-        draw.ellipse((x - 4.5 * unit, y - 4.5 * unit, x + 4.5 * unit, y + 4.5 * unit), fill=INK)
-        draw.ellipse((cx - radius, cy - radius, cx + radius, cy + radius), fill=PAPER, outline=INK, width=max(round(2.5 * unit), 1))
-        draw.text((cx, cy), str(number), fill=INK, font=font, anchor="mm")
+        draw.line((x, y, cx, cy), fill=GOLD, width=max(round(2.5 * unit), 1))
+        draw.ellipse((x - 4.5 * unit, y - 4.5 * unit, x + 4.5 * unit, y + 4.5 * unit), fill=GOLD)
+        draw.ellipse((cx - radius, cy - radius, cx + radius, cy + radius), fill=GOLD)
+        draw.text((cx, cy), str(number), fill=NAVY, font=font, anchor="mm")
     return image
 
 
@@ -81,8 +91,3 @@ def write_gif(frames, hold, target, accents=()):
         palette = Path(folder) / "palette.png"
         build_palette(frozen, hold, accents, palette)
         encode(frozen, hold, ["-filter_complex", graph, "-loop", "0"], target, ["-i", str(palette)])
-
-
-def write_mp4(frames, hold, target):
-    arguments = ["-vf", f"fps={FRAMES_PER_SECOND}", "-c:v", "libx264", "-crf", "20", "-preset", "slow", "-pix_fmt", "yuv420p", "-movflags", "+faststart"]
-    encode(frames, hold, arguments, target)
