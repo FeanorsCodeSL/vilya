@@ -8,8 +8,6 @@
 
 The DGX Spark slides into a printed shell with a large heatsink on top of it. Two quiet 80 mm fans at the front pull air through dust filters, send it at the Spark and between the heatsink fins, and let it out through the open rear. A dial sets how fast the fans turn. If you own more than one Spark, each case locks onto the one below.
 
-Named after Vilya, the Ring of Air, which Elrond wore in Rivendell.
-
 ![Every part of the case coming together](media/exploded.gif)
 
 ## What you need
@@ -55,7 +53,5 @@ One case is 172 mm wide, 201 mm deep and 107 mm high. Each case you stack adds 1
 ## License
 
 Everything in this repository is free to use, change and sell under the [MIT license](LICENSE): the printable files, the manuals, the animations and the code that renders them.
-
-We checked the fit against the [1:1 DGX Spark model by SchwickSchwimmer](https://makerworld.com/en/models/2107931-nvidia-dgx-spark). It has its own license and is not included here. The Spark in our images is a model we made ourselves.
 
 Vilya is made by [Fëanor's Code](https://feanorscode.com/en). NVIDIA and Noctua are trademarks of their owners, who have no part in this project.
